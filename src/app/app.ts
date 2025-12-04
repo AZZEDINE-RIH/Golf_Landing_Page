@@ -4,9 +4,10 @@ import { VideoSection } from './video-section/video-section';
 import { Navbar } from './navbar/navbar';
 import { HeroSectionMain } from './hero-section-main/hero-section-main';
 import { AboutSection } from './about-section/about-section';
+import { Footer } from './footer/footer';
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet,Navbar,VideoSection,HeroSectionMain,AboutSection],
+  imports: [RouterOutlet,Navbar,VideoSection,HeroSectionMain,AboutSection,Footer],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
