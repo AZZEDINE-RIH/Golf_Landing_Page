@@ -1,3 +1,12 @@
+   :root {
+            --primary-color: #ffffff;
+            --secondary-color: #000000;
+            --background-dark: #1a1a1a;
+            --text-light: #fff;
+            --white: #fff;
+            --black: #000;
+        }
+  
   .container {
             padding: 40px;
             max-width: 1600px;

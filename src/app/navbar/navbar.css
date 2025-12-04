@@ -1,3 +1,12 @@
+   :root {
+            --primary-color: #ffffff;
+            --secondary-color: #000000;
+            --background-dark: #1a1a1a;
+            --text-light: #fff;
+            --white: #fff;
+            --black: #000;
+        }
+  
   .navbar-container {
             width: 100%;
             display: flex;
@@ -16,7 +25,6 @@
             padding: 20px 40px;
             position: relative;
             z-index: 1000;
-            color: white;
         }
 
         .logo {
@@ -41,7 +49,7 @@
         }
 
         .navbar nav a {
-            color: var(--text-light);
+            color:#fff;
             text-decoration: none;
             font-size: 15px;
             opacity: 0.9;
@@ -100,8 +108,8 @@
         }
 
         .navbar .card-title01 {
-            background-color: var(--white);
-            color: var(--black);
+            background-color: white;
+            color: black;
             font-size: 14px;
             padding: 12px 20px;
             border-radius: 25px;
